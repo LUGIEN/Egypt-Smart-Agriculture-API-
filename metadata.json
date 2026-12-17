@@ -1,0 +1,116 @@
+{
+    "features": [
+        "governorate",
+        "region",
+        "month",
+        "season",
+        "soil_texture",
+        "N",
+        "P",
+        "K",
+        "pH",
+        "EC_dS_per_m",
+        "organic_matter_pct",
+        "temperature",
+        "temp_max",
+        "temp_min",
+        "humidity",
+        "rainfall"
+    ],
+    "categorical_options": {
+        "governorate": [
+            "Assiut",
+            "Aswan",
+            "Beheira",
+            "Dakahlia",
+            "Fayoum",
+            "Gharbia",
+            "Giza",
+            "Ismailia",
+            "Kafr El-Sheikh",
+            "Menoufia",
+            "Minya",
+            "Qena",
+            "Sharqia",
+            "Sohag"
+        ],
+        "region": [
+            "Canal/Desert fringe",
+            "Delta",
+            "Delta/Desert fringe",
+            "Greater Cairo",
+            "Middle Egypt",
+            "Upper Egypt"
+        ],
+        "season": [
+            "Annual (spring plant)",
+            "Perennial (plant in spring)",
+            "Summer",
+            "Winter",
+            "Winter/Nili"
+        ],
+        "soil_texture": [
+            "Clay",
+            "Clay (saline)",
+            "Clay loam",
+            "Loam",
+            "Sandy",
+            "Sandy loam",
+            "Silty clay"
+        ]
+    },
+    "numeric_ranges": {
+        "month": {
+            "min": 1.0,
+            "max": 12.0
+        },
+        "N": {
+            "min": 6.0,
+            "max": 131.0
+        },
+        "P": {
+            "min": 17.0,
+            "max": 61.0
+        },
+        "K": {
+            "min": 8.0,
+            "max": 67.0
+        },
+        "pH": {
+            "min": 7.22,
+            "max": 8.5
+        },
+        "EC_dS_per_m": {
+            "min": 0.69,
+            "max": 5.64
+        },
+        "organic_matter_pct": {
+            "min": 0.7,
+            "max": 2.2
+        },
+        "temperature": {
+            "min": 10.7,
+            "max": 37.11
+        },
+        "temp_max": {
+            "min": 19.94,
+            "max": 45.54
+        },
+        "temp_min": {
+            "min": 5.59,
+            "max": 29.41
+        },
+        "humidity": {
+            "min": 10.0,
+            "max": 91.55
+        },
+        "rainfall": {
+            "min": 0.0,
+            "max": 30.31
+        }
+    },
+    "model_name": "Tuned XGBoost",
+    "accuracy": 0.7534246575342466,
+    "macro_f1": 0.7457992578611657,
+    "weighted_f1": 0.751370985376004
+}
